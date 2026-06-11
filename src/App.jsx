@@ -32,12 +32,6 @@ function App() {
   const copyPasswordtoClipBoard = useCallback( ()=>{
     passref.current?.select()
     window.navigator.clipboard.writeText(Password) ; 
-    // const showres = document.createElement('h2') ; 
-    // showres.innerText("password coppied") ; 
-    // showres.style.color = "green" ; 
-    // const mainDiv =  document.getElementById("main") ; 
-    // mainDiv.appendChild(showres) ; 
-
   } , [Password])
  
   return (
